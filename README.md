@@ -56,5 +56,7 @@ If Windows blocks it or removes it:
 
 ---
 
+<p align="center"><b>Do you not trust Turbo?</b> <a href="https://github.com/Dalamarious/Turbo-injector">Check the injector code yourself.</a></p>
+
 <p align="center"><sub>Not made by or affiliated with Feral Interactive, SEGA or Creative Assembly.<br>
 This page holds the downloads only.</sub></p>
