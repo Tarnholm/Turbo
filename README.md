@@ -15,6 +15,9 @@ Shorter AI turns, quicker loading, and fixes for crashes and freezes.</p>
 
 <p align="center"><sub>Click the button above. One file, about 37 MB. It updates itself, so you only download it once.</sub></p>
 
+<p align="center"><sub>© 2026 Viktor Tärnholm. All Rights Reserved. RR Turbo is proprietary, closed-source software: copying, reverse engineering or redistribution is prohibited. See <a href="LICENSE">LICENSE</a>.</sub></p>
+
+
 ---
 
 ## What it does
